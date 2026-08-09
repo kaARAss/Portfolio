@@ -2,12 +2,12 @@
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <link rel="icon" type="image/svg+xml" href="./logo.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Artem WEB — разработка сайтов под ключ, админ-панель, продвижение и Яндекс.Директ. Портфолио работ." />
     <title>Artem WEB — Портфолио</title>
-    <script type="module" crossorigin src="/assets/index-289bedbb.js"></script>
-    <link rel="stylesheet" href="/assets/index-9a6524ee.css">
+    <script type="module" crossorigin src="./assets/index-b8ff9250.js"></script>
+    <link rel="stylesheet" href="./assets/index-9a6524ee.css">
   </head> 
   <body class="light-theme">
     <div class="experience">
@@ -20,7 +20,7 @@
 
     <div class="items">    
       <div class="logo">
-      <img id="logo" src="/logo.svg" alt="Artem WEB">
+      <img id="logo" src="./logo.svg" alt="Artem WEB">
     </div>
       <div class="loading">
         <div class="circle"></div>
@@ -139,8 +139,8 @@
               Сайт под ключ для экстрим-клуба: от структуры и дизайна до запуска. Собрал одностраничник с кинематографичным первым экраном, каталогом туров с ценами, галереей заездов, отзывами и сертификатами. Отдельно продумал главный сценарий — быстрая запись на заезд с любого блока страницы. Адаптив под телефон, онлайн-чат для заявок, подключение домена и хостинга.
             </p>
             <div class="project-shots">
-              <a href="/projects/project1-1.jpg" class="shot"><img src="/projects/project1-1.jpg" alt="MOTOGOST — главная страница" loading="lazy" decoding="async"></a>
-              <a href="/projects/project1-2.jpg" class="shot"><img src="/projects/project1-2.jpg" alt="MOTOGOST — услуги и цены" loading="lazy" decoding="async"></a>
+              <a href="projects/project1-1.jpg" class="shot"><img src="./projects/project1-1.jpg" alt="MOTOGOST — главная страница" loading="lazy" decoding="async"></a>
+              <a href="projects/project1-2.jpg" class="shot"><img src="./projects/project1-2.jpg" alt="MOTOGOST — услуги и цены" loading="lazy" decoding="async"></a>
             </div>
             <div class="button-div">
               <button class="green-button wide-button" onclick="window.open('https://motogost.ru/')">Смотреть сайт</button>
@@ -152,8 +152,8 @@
               Сайт для глэмпинга с отдыхом в утеплённых типи в 20 км от Петербурга. Главный экран собрал как вращающуюся панораму из живых фото у костра — гость сразу чувствует атмосферу вместо обычной статичной картинки. Дальше: услуги с ценами (типи, русская баня, купель фурако), подарочные сертификаты, раздел мероприятий и бронирование в один клик. Быстрая связь через телефон, ВК и Telegram прямо из шапки.
             </p>
             <div class="project-shots">
-              <a href="/projects/project2-1.jpg" class="shot"><img src="/projects/project2-1.jpg" alt="Типи-Трип — 3D-панорама на главной" loading="lazy" decoding="async"></a>
-              <a href="/projects/project2-2.jpg" class="shot"><img src="/projects/project2-2.jpg" alt="Типи-Трип — услуги и цены" loading="lazy" decoding="async"></a>
+              <a href="projects/project2-1.jpg" class="shot"><img src="./projects/project2-1.jpg" alt="Типи-Трип — 3D-панорама на главной" loading="lazy" decoding="async"></a>
+              <a href="projects/project2-2.jpg" class="shot"><img src="./projects/project2-2.jpg" alt="Типи-Трип — услуги и цены" loading="lazy" decoding="async"></a>
             </div>
             <div class="button-div">
               <button class="green-button wide-button" onclick="window.open('https://tipi-trip.ru/')">Смотреть сайт</button>
@@ -165,8 +165,8 @@
               Многостраничный сайт для мотопроката: аренда эндуро, питбайков и квадроциклов, авторские туры по Уралу и ремонт мототехники. Сделал главную с интерактивным выбором раздела — посетитель листает блоки «Аренда» и «Ремонт» и попадает точно в нужную услугу. Внутри — каталог из 6+ туров с ценами и описанием маршрутов, прайс по технике, кнопки быстрой записи на каждом экране и связь через Telegram, ВК и MAX. Смелая айдентика в чёрно-красных тонах под характер бренда.
             </p>
             <div class="project-shots">
-              <a href="/projects/project3-1.jpg" class="shot"><img src="/projects/project3-1.jpg" alt="Титаны Драйва — главная страница" loading="lazy" decoding="async"></a>
-              <a href="/projects/project3-2.jpg" class="shot"><img src="/projects/project3-2.jpg" alt="Титаны Драйва — каталог туров" loading="lazy" decoding="async"></a>
+              <a href="projects/project3-1.jpg" class="shot"><img src="./projects/project3-1.jpg" alt="Титаны Драйва — каталог техники и цены" loading="lazy" decoding="async"></a>
+              <a href="projects/project3-2.jpg" class="shot"><img src="./projects/project3-2.jpg" alt="Титаны Драйва — главная страница" loading="lazy" decoding="async"></a>
             </div>
             <div class="button-div">
               <button class="green-button wide-button" onclick="window.open('https://xn----7sbbajkzm6a6aqb3j.xn--p1ai/')">Смотреть сайт</button>
@@ -331,7 +331,7 @@
           if (!link) return;
           e.preventDefault();
           var pic = link.querySelector("img");
-          open(link.getAttribute("href"), pic ? pic.getAttribute("alt") : "");
+          open(pic ? pic.currentSrc || pic.src : link.href, pic ? pic.getAttribute("alt") : "");
         });
 
         closeBtn.addEventListener("click", close);
