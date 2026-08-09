@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Artem WEB — разработка сайтов под ключ, админ-панель, продвижение и Яндекс.Директ. Портфолио работ." />
+    <title>Artem WEB — Портфолио</title>
+    <script type="module" crossorigin src="/assets/index-289bedbb.js"></script>
+    <link rel="stylesheet" href="/assets/index-9a6524ee.css">
+  </head> 
+  <body class="light-theme">
+    <div class="experience">
+      <canvas class="experience-canvas"></canvas>
+    </div>
+
+<!-- Preloader -->
+<div class="preloader">
+  <div class="preloader-wrapper">
+
+    <div class="items">    
+      <div class="logo">
+      <img id="logo" src="./logo.svg" alt="Artem WEB">
+    </div>
+      <div class="loading">
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+      </div>
+      <div class="facts">
+        <h5 id="fact-title"></h5>
+        <p id="fact"></p>
+      </div>
+      <div class="load-status">
+        <div class="load-track"><div class="load-fill" id="load-fill"></div></div>
+        <p class="load-progress" id="load-progress">Загружаю комнату… 0%</p>
+        <p class="load-hint">Крутите колёсико или свайпните — пропущу вступление и сразу отдам скролл</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+    <div class="page" asscroll-container>
+        
+      <div class="toggle-bar">
+        <label class="theme-switch">
+          <input type="checkbox" name="checkbox" class="theme-switch__checkbox">
+          <div class="theme-switch__container">
+            <div class="theme-switch__clouds"></div>
+            <div class="theme-switch__stars-container">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 55" fill="none">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M135.831 3.00688C135.055 3.85027 134.111 4.29946 133 4.35447C134.111 4.40947 135.055 4.85867 135.831 5.71123C136.607 6.55462 136.996 7.56303 136.996 8.72727C136.996 7.95722 137.172 7.25134 137.525 6.59129C137.886 5.93124 138.372 5.39954 138.98 5.00535C139.598 4.60199 140.268 4.39114 141 4.35447C139.88 4.2903 138.936 3.85027 138.16 3.00688C137.384 2.16348 136.996 1.16425 136.996 0C136.996 1.16425 136.607 2.16348 135.831 3.00688ZM31 23.3545C32.1114 23.2995 33.0551 22.8503 33.8313 22.0069C34.6075 21.1635 34.9956 20.1642 34.9956 19C34.9956 20.1642 35.3837 21.1635 36.1599 22.0069C36.9361 22.8503 37.8798 23.2903 39 23.3545C38.2679 23.3911 37.5976 23.602 36.9802 24.0053C36.3716 24.3995 35.8864 24.9312 35.5248 25.5913C35.172 26.2513 34.9956 26.9572 34.9956 27.7273C34.9956 26.563 34.6075 25.5546 33.8313 24.7112C33.0551 23.8587 32.1114 23.4095 31 23.3545ZM0 36.3545C1.11136 36.2995 2.05513 35.8503 2.83131 35.0069C3.6075 34.1635 3.99559 33.1642 3.99559 32C3.99559 33.1642 4.38368 34.1635 5.15987 35.0069C5.93605 35.8503 6.87982 36.2903 8 36.3545C7.26792 36.3911 6.59757 36.602 5.98015 37.0053C5.37155 37.3995 4.88644 37.9312 4.52481 38.5913C4.172 39.2513 3.99559 39.9572 3.99559 40.7273C3.99559 39.563 3.6075 38.5546 2.83131 37.7112C2.05513 36.8587 1.11136 36.4095 0 36.3545ZM56.8313 24.0069C56.0551 24.8503 55.1114 25.2995 54 25.3545C55.1114 25.4095 56.0551 25.8587 56.8313 26.7112C57.6075 27.5546 57.9956 28.563 57.9956 29.7273C57.9956 28.9572 58.172 28.2513 58.5248 27.5913C58.8864 26.9312 59.3716 26.3995 59.9802 26.0053C60.5976 25.602 61.2679 25.3911 62 25.3545C60.8798 25.2903 59.9361 24.8503 59.1599 24.0069C58.3837 23.1635 57.9956 22.1642 57.9956 21C57.9956 22.1642 57.6075 23.1635 56.8313 24.0069ZM81 25.3545C82.1114 25.2995 83.0551 24.8503 83.8313 24.0069C84.6075 23.1635 84.9956 22.1642 84.9956 21C84.9956 22.1642 85.3837 23.1635 86.1599 24.0069C86.9361 24.8503 87.8798 25.2903 89 25.3545C88.2679 25.3911 87.5976 25.602 86.9802 26.0053C86.3716 26.3995 85.8864 26.9312 85.5248 27.5913C85.172 28.2513 84.9956 28.9572 84.9956 29.7273C84.9956 28.563 84.6075 27.5546 83.8313 26.7112C83.0551 25.8587 82.1114 25.4095 81 25.3545ZM136 36.3545C137.111 36.2995 138.055 35.8503 138.831 35.0069C139.607 34.1635 139.996 33.1642 139.996 32C139.996 33.1642 140.384 34.1635 141.16 35.0069C141.936 35.8503 142.88 36.2903 144 36.3545C143.268 36.3911 142.598 36.602 141.98 37.0053C141.372 37.3995 140.886 37.9312 140.525 38.5913C140.172 39.2513 139.996 39.9572 139.996 40.7273C139.996 39.563 139.607 38.5546 138.831 37.7112C138.055 36.8587 137.111 36.4095 136 36.3545ZM101.831 49.0069C101.055 49.8503 100.111 50.2995 99 50.3545C100.111 50.4095 101.055 50.8587 101.831 51.7112C102.607 52.5546 102.996 53.563 102.996 54.7273C102.996 53.9572 103.172 53.2513 103.525 52.5913C103.886 51.9312 104.372 51.3995 104.98 51.0053C105.598 50.602 106.268 50.3911 107 50.3545C105.88 50.2903 104.936 49.8503 104.16 49.0069C103.384 48.1635 102.996 47.1642 102.996 46C102.996 47.1642 102.607 48.1635 101.831 49.0069Z" fill="currentColor"></path>
+              </svg>
+            </div>
+            <div class="theme-switch__circle-container">
+              <div class="theme-switch__sun-moon-container">
+                <div class="theme-switch__moon">
+                  <div class="theme-switch__spot"></div>
+                  <div class="theme-switch__spot"></div>
+                  <div class="theme-switch__spot"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </label>
+      </div>
+
+      <div class="page-wrapper" asscroll>
+        <section class="hero">
+          <div class="hero-wrapper">
+            <!--Intro-->
+            <div class="intro-text">Добро пожаловать в моё портфолио!</div>
+            <div class="arrow-svg-wrapper"><svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 -960 960 960" width="24"><path fill="currentColor" d="M480-362q-8 0-15-2.5t-13-8.5L268-557q-11-11-11-28t11-28q11-11 28-11t28 11l156 156 156-156q11-11 28-11t28 11q11 11 11 28t-11 28L508-373q-6 6-13 8.5t-15 2.5Z"/></svg></div>
+            <div class="hero-main">
+              <h1 class="hero-main-title">Artem</h1>
+              <p class="hero-main-description"></p>
+            </div>
+            <div class="hero-second">
+              <p class="hero-second-subheading first-sub">Artem WEB</p>
+              <p class="hero-second-description second-sub">Портфолио</p>
+            </div>
+
+          </div>
+        </section>
+        <div class="first-move section-margin"></div>
+
+        <section class="first-section section left">
+          <div class="progress-wrapper progress-bar-wrapper-left">
+            <div class="progress-bar"></div>
+          </div>
+          <div class="section-intro-wrapper">
+            <h1 class="section-title">
+              <span class="section-title-text">Обо мне!</span>
+              <div class="section-title-decoration styleOne"></div>
+              <div class="section-title-decoration styleTwo"></div>
+              <div class="section-title-decoration styleThree"></div>
+            </h1>
+            <span class="section-number">01</span>
+          </div>
+
+          <div class="section-detail-wrapper">
+            <h3 class="section-heading">Добро пожаловать в мою комнату 🪑</h3>
+            <p class="section-text">Вы оказались в самом уютном углу этого сайта. Кресло у окна, тёплый свет, кружка рядом — именно здесь рождаются идеи и пишется код. Осмотритесь 👀, я всё покажу.</p>
+            <h3 class="section-heading">Кто я? 👋</h3>
+            <p class="section-text">Привет! Меня зовут Артём, и уже 2+ года я занимаюсь полной разработкой сайтов — от первого макета до запуска на боевом сервере. Беру проект целиком: дизайн, вёрстка, логика, домен, хостинг. Вам не нужно искать три разных подрядчика ✌️</p>
+            <h3 class="section-heading">Что меня драйвит? 🚀</h3>
+            <p class="section-text">Сайт, который просто «красивый», меня не устраивает — он должен приводить клиентов. Поэтому я настраиваю базовое продвижение и рекламу в Яндекс.Директ 📈, чтобы ваш проект начал работать сразу после запуска.</p>
+            <div class="button-div"><button class="green-button wide-button" onclick="window.open('https://t.me/kaarass00')">Связаться</button></div>
+          </div>
+        </section>
+
+        <div class="second-move section-margin"></div>
+
+        <section class="second-section section right">
+          <div class="progress-wrapper progress-bar-wrapper-right">
+            <div class="progress-bar blue-background"></div>
+          </div>
+          <div class="section-intro-wrapper blue-text blue-border">
+            <h1 class="section-title blue-text blue-border">
+              <span class="section-title-text blue-text">Мои работы!</span>
+              <div class="section-title-decoration styleOne blue-border"></div>
+              <div class="section-title-decoration styleTwo blue-border"></div>
+              <div class="section-title-decoration styleThree blue-background blue-border"></div>
+            </h1>
+            <span class="section-number blue-text">02</span>
+          </div>
+
+          <div class="section-detail-wrapper">
+            <h3 class="section-heading">Загляните в мою мастерскую</h3>
+            <p class="section-text">Здесь живут проекты, которые я довёл от идеи до работающего сайта. Каждый — со своей задачей, своей айдентикой и своими заявками 👨‍💻</p>
+            <div class="button-div">
+              <button class="green-button wide-button" onclick="window.open('https://t.me/kaarass00')">Обсудить проект</button>
+            </div>
+
+            <h3 class="section-heading">MOTOGOST — прокат эндуро и питбайков 🏍️</h3>
+            <a href="https://motogost.ru/" class="project-link">Заезды в горах Урала · 30 минут от Екатеринбурга</a>
+            <p class="section-text">
+              Сайт под ключ для экстрим-клуба: от структуры и дизайна до запуска. Собрал одностраничник с кинематографичным первым экраном, каталогом туров с ценами, галереей заездов, отзывами и сертификатами. Отдельно продумал главный сценарий — быстрая запись на заезд с любого блока страницы. Адаптив под телефон, онлайн-чат для заявок, подключение домена и хостинга.
+            </p>
+            <div class="project-shots">
+              <a href="/projects/project1-1.jpg" class="shot"><img src="/projects/project1-1.jpg" alt="MOTOGOST — главная страница" loading="lazy" decoding="async"></a>
+              <a href="/projects/project1-2.jpg" class="shot"><img src="/projects/project1-2.jpg" alt="MOTOGOST — услуги и цены" loading="lazy" decoding="async"></a>
+            </div>
+            <div class="button-div">
+              <button class="green-button wide-button" onclick="window.open('https://motogost.ru/')">Смотреть сайт</button>
+            </div>
+
+            <h3 class="section-heading">Типи-Трип — глэмпинг под Санкт-Петербургом 🔥</h3>
+            <a href="https://tipi-trip.ru/" class="project-link">Интерактивная 3D-панорама на первом экране</a>
+            <p class="section-text">
+              Сайт для глэмпинга с отдыхом в утеплённых типи в 20 км от Петербурга. Главный экран собрал как вращающуюся панораму из живых фото у костра — гость сразу чувствует атмосферу вместо обычной статичной картинки. Дальше: услуги с ценами (типи, русская баня, купель фурако), подарочные сертификаты, раздел мероприятий и бронирование в один клик. Быстрая связь через телефон, ВК и Telegram прямо из шапки.
+            </p>
+            <div class="project-shots">
+              <a href="/projects/project2-1.jpg" class="shot"><img src="/projects/project2-1.jpg" alt="Типи-Трип — 3D-панорама на главной" loading="lazy" decoding="async"></a>
+              <a href="/projects/project2-2.jpg" class="shot"><img src="/projects/project2-2.jpg" alt="Типи-Трип — услуги и цены" loading="lazy" decoding="async"></a>
+            </div>
+            <div class="button-div">
+              <button class="green-button wide-button" onclick="window.open('https://tipi-trip.ru/')">Смотреть сайт</button>
+            </div>
+
+            <h3 class="section-heading">Титаны Драйва — прокат эндуро и квадроциклов ⛰️</h3>
+            <a href="https://xn----7sbbajkzm6a6aqb3j.xn--p1ai/" class="project-link">Мотоаренда, туры и мотосервис в Екатеринбурге</a>
+            <p class="section-text">
+              Многостраничный сайт для мотопроката: аренда эндуро, питбайков и квадроциклов, авторские туры по Уралу и ремонт мототехники. Сделал главную с интерактивным выбором раздела — посетитель листает блоки «Аренда» и «Ремонт» и попадает точно в нужную услугу. Внутри — каталог из 6+ туров с ценами и описанием маршрутов, прайс по технике, кнопки быстрой записи на каждом экране и связь через Telegram, ВК и MAX. Смелая айдентика в чёрно-красных тонах под характер бренда.
+            </p>
+            <div class="project-shots">
+              <a href="/projects/project3-1.jpg" class="shot"><img src="/projects/project3-1.jpg" alt="Титаны Драйва — главная страница" loading="lazy" decoding="async"></a>
+              <a href="/projects/project3-2.jpg" class="shot"><img src="/projects/project3-2.jpg" alt="Титаны Драйва — каталог туров" loading="lazy" decoding="async"></a>
+            </div>
+            <div class="button-div">
+              <button class="green-button wide-button" onclick="window.open('https://xn----7sbbajkzm6a6aqb3j.xn--p1ai/')">Смотреть сайт</button>
+            </div>
+
+            <h3 class="section-heading">Нужен такой же сайт? 💬</h3>
+            <p class="section-text">Расскажите про свою задачу — предложу структуру, покажу похожие решения и назову срок с ценой. Пишите в Telegram, отвечаю быстро.</p>
+            <div class="button-div">
+              <button class="green-button wide-button" onclick="window.open('https://t.me/kaarass00')">Написать в Telegram</button>
+            </div>
+          </div>
+          </section>
+          
+          <div class="third-move section-margin"></div>
+          
+          <section class="third-section section left">
+            <div class="progress-wrapper progress-bar-wrapper-left">
+              <div class="progress-bar green-background"></div>
+            </div>
+            <div class="section-intro-wrapper green-text green-border">
+              <h1 class="section-title green-text green-border">
+                <span class="section-title-text green-text">Мои навыки!</span>
+                <div class="section-title-decoration styleOne green-border"></div>
+                <div class="section-title-decoration styleTwo green-border"></div>
+                <div class="section-title-decoration styleThree green-background green-border"></div>
+              </h1>
+              <span class="section-number green-text">03</span>
+            </div>
+          
+            <div class="section-detail-wrapper">
+              <h3 class="section-heading">Проверял часы? 🕔</h3>
+              <p class="section-text">Время не стоит на месте — и я тоже. Постоянно докручиваю навыки: от чистого кода до понятного интерфейса. Сложные задачи — это просто повод стать лучше ☯</p>
+              <div class="button-div"><button class="green-button wide-button" onclick="window.open('https://t.me/kaarass00')">Написать в Telegram</button></div>
+              <h3 class="section-heading">Разработка</h3>
+              <p class="section-text">HTML, CSS, JavaScript</p>
+              <h3 class="section-heading">Управление контентом</h3>
+              <p class="section-text">Админ-панель для самостоятельного редактирования сайта</p>
+              <h3 class="section-heading">Продвижение</h3>
+              <p class="section-text">Яндекс.Директ, SEO, Яндекс.Метрика</p>
+              <h3 class="section-heading">Что умеют мои сайты</h3>
+              <p class="section-text">Современный дизайн без шаблонности, плавные анимации при скролле, эффекты появления блоков, интерактивные 3D-панорамы и параллакс, аккуратный адаптив под любой экран, онлайн-заявки и формы.</p>
+              <h3 class="section-heading">Скорость и техничка</h3>
+              <p class="section-text">Сжимаю картинки и код, чтобы сайт открывался за секунду даже на мобильном интернете. Настраиваю мета-теги, favicon, карту сайта и SSL — сайт сразу готов к рекламе и поиску.</p>
+              <h3 class="section-heading">Интеграции</h3>
+              <p class="section-text">Telegram, ВКонтакте, MAX, онлайн-чат, формы заявок</p>
+            </div>
+          </section>
+          
+          <div class="fourth-move section-margin"></div>
+          
+
+
+        <section class="fourth-section section right">
+          <div class="progress-wrapper progress-bar-wrapper-right">
+            <div class="progress-bar blue-background"></div>
+          </div>
+          <div class="section-intro-wrapper blue-text blue-border">
+            <h1 class="section-title blue-text blue-border">
+              <span class="section-title-text blue-text">Контакты!</span>
+              <div class="section-title-decoration styleOne blue-border"></div>
+              <div class="section-title-decoration styleTwo blue-border"></div>
+              <div class="section-title-decoration styleThree blue-background blue-border"></div>
+            </h1>
+            <span class="section-number blue-text">04</span>
+          </div>
+
+          <div class="section-detail-wrapper">
+            <h3 class="section-heading">Ещё не написал? 📨</h3>
+            <p class="section-text">Расскажи про свой проект — отвечу быстро и по делу: что можно сделать, за какой срок и сколько это будет стоить.</p>
+            <div class="button-div"><button class="green-button wide-button" onclick="window.open('tel:+79122636001')">+7 (912) 263-60-01</button></div>
+            <h3 class="section-heading">Давай на связи 💡</h3>
+            <p class="section-text">Пиши в Telegram или ВКонтакте — как удобнее. Обсудим идею, покажу похожие работы и предложу решение под твою задачу.</p>
+            <div class="button-div">
+              <button class="green-button wide-button" onclick="window.open('https://t.me/kaarass00')">Telegram</button>
+              <button class="green-button wide-button" onclick="window.open('https://vk.ru/kaarass00')">ВКонтакте</button>
+            </div>
+            <h3 class="section-heading">Букет от меня 💐</h3>
+            <p class="section-text">Небольшой знак благодарности за то, что дошёл до конца. Спасибо, что заглянул 😊</p>
+            <h3 class="section-heading">Как всё будет 🗺️</h3>
+            <p class="section-text">
+              1. Обсуждаем задачу и вашу нишу — бесплатно.<br>
+              2. Согласовываем структуру, референсы и цену.<br>
+              3. Собираю сайт и показываю его на рабочей ссылке.<br>
+              4. Правки, запуск на домене, настройка рекламы и аналитики.
+            </p>
+            <h3 class="section-heading">Отвечаю быстро ⚡</h3>
+            <p class="section-text">Обычно на связи с 10:00 до 23:00 по Екатеринбургу. Напишите в любое время — отвечу, как только увижу сообщение.</p>
+            <div class="button-div">
+              <button class="green-button wide-button" onclick="window.open('https://t.me/kaarass00')">Написать в Telegram</button>
+            </div>
+          </div>
+        </section>
+
+        <div class="fifth-move section-margin"></div>
+
+        <section class="fifth-section section left">
+          <div class="progress-wrapper progress-bar-wrapper-left">
+            <div class="progress-bar"></div>
+          </div>
+          <div class="section-intro-wrapper">
+            <h1 class="section-title">
+              <span class="section-title-text">И НАКОНЕЦ!</span>
+              <div class="section-title-decoration styleOne"></div>
+              <div class="section-title-decoration styleTwo"></div>
+              <div class="section-title-decoration styleThree"></div>
+            </h1>
+            <span class="section-number">05</span>
+          </div>
+
+          <div class="section-detail-wrapper">
+            <h3 class="section-heading">Ну вот и всё! 😳</h3>
+            <p class="section-text">Спасибо, что прогулялся по моему портфолио до самого конца. Надеюсь, этот сайт оставил приятное впечатление.</p>
+            <h3 class="section-heading">Оставайся любопытным ⚡</h3>
+            <p class="section-text">Питай своё любопытство и не переставай создавать. Путь обучения не заканчивается никогда.</p>
+            <div class="button-div credit"><h5>© Artem WEB, 2026</h5></div>
+          </div>
+        </section>
+      </div>
+    </div>
+    <!-- Просмотр фото -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Закрыть">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M18.3 5.71 12 12.01l-6.3-6.3-1.41 1.41 6.3 6.3-6.3 6.3 1.41 1.41 6.3-6.3 6.3 6.3 1.41-1.41-6.3-6.3 6.3-6.3z"/></svg>
+      </button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" src="" alt="">
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+    </div>
+
+    <script>
+      (function () {
+        var box = document.getElementById("lightbox");
+        var img = document.getElementById("lightbox-img");
+        var cap = document.getElementById("lightbox-caption");
+        var closeBtn = document.getElementById("lightbox-close");
+
+        function lockScroll() {
+          try { window.asscrollInstance.disable({ inputOnly: true }); } catch (e) {}
+        }
+        function unlockScroll() {
+          try { window.asscrollInstance.enable({ restore: true }); } catch (e) {}
+        }
+
+        function open(src, alt) {
+          img.src = src;
+          img.alt = alt || "";
+          cap.textContent = alt || "";
+          box.classList.add("is-open");
+          box.setAttribute("aria-hidden", "false");
+          lockScroll();
+        }
+        function close() {
+          box.classList.remove("is-open");
+          box.setAttribute("aria-hidden", "true");
+          unlockScroll();
+          setTimeout(function () { if (!box.classList.contains("is-open")) img.src = ""; }, 300);
+        }
+
+        document.addEventListener("click", function (e) {
+          var link = e.target.closest ? e.target.closest("a.shot") : null;
+          if (!link) return;
+          e.preventDefault();
+          var pic = link.querySelector("img");
+          open(link.getAttribute("href"), pic ? pic.getAttribute("alt") : "");
+        });
+
+        closeBtn.addEventListener("click", close);
+        box.addEventListener("click", function (e) {
+          if (e.target === box || e.target.classList.contains("lightbox-figure")) close();
+        });
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && box.classList.contains("is-open")) close();
+        });
+      })();
+    </script>
+
+    
+  </body>
+</html>
